@@ -1,6 +1,6 @@
 Welcome to the Dapsco wiki!
 
-So as I go on with Joomla I'll add stuff here.
+So as I go on with Joomla from now on, I'll add stuff here.
 
 ##Images##
 Images for the template are stored in this directory:
